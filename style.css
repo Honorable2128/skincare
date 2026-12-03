@@ -273,7 +273,7 @@ footer p {
   gap: 30px;
 }
 
-.testimonial-wrap{
+.testimonial-wrap {
   display: flex;
   flex-direction: column;
   gap: 30px;
@@ -313,7 +313,7 @@ footer p {
   border-radius: 50%;
 }
 
-.testimonial-test{
+.testimonial-test {
   display: flex;
   flex-direction: column;
   gap: 11px;
@@ -338,5 +338,3 @@ footer p {
   letter-spacing: -1%;
   color: #000;
 }
-
-
