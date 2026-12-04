@@ -66,7 +66,7 @@ main {
   width: 350px;
   height: 444px;
   gap: 40px;
-  background-image: url(./public/image/Group\ 37.png);
+  background-image: url(./asset/image/Group\ 37.png);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: bottom -100px left -300px;
@@ -426,7 +426,7 @@ footer p {
     padding: 40px 0 0;
     overflow: hidden;
     height: 600px;
-    background-image: url(./public/image/Group\ 37\(1\).png);
+    background-image: url(./asset/image/Group\ 37\(1\).png);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center bottom 20px;
@@ -497,7 +497,7 @@ footer p {
   }
 
   footer {
-    height: auto; /* Removes the tall 822px mobile height */
+    height: auto;
     padding: 60px 80px 30px;
   }
 
