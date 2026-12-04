@@ -21,12 +21,19 @@ body {
   font-family: "aeonik-trial", sans-serif;
 }
 
-header {
+.header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 20px 18px;
   background-color: var(--color-netural-white);
+}
+
+nav,
+.header-left,
+.header-foot,
+.hero-images {
+  display: none;
 }
 
 .header-logo {
@@ -43,7 +50,7 @@ main {
   padding: 0 20px;
 }
 
-.hero-section {
+#hero-section {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -69,29 +76,29 @@ main {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  width: 341px;
+  /* width: 341px; */
   height: 189px;
 }
 
 .hero-text h1 {
   font-weight: 400;
-  font-style: Regular;
   font-size: 58px;
-  line-height: 100%;
   letter-spacing: -1%;
 }
 
 .hero-text h2 {
   font-weight: 400;
-  font-style: Regular;
   font-size: 58px;
   line-height: 100%;
   letter-spacing: -1%;
 }
 
+.send {
+  display: none;
+}
+
 .hero-text p {
   font-weight: 300;
-  font-style: Light;
   font-size: 19px;
   line-height: 120%;
   letter-spacing: -1%;
@@ -106,7 +113,7 @@ button {
   height: 57px;
   border-radius: 71.38px;
   gap: 7px;
-  padding: 11px 21px;
+  padding: 10px 21px;
   font-weight: 300;
   font-style: Light;
   font-size: 32px;
@@ -125,7 +132,7 @@ footer {
   height: 822px;
   background-color: var(--color-button);
   color: var(--color-netural-white);
-  padding: 10px 50px;
+  /* padding: 10px 50px; */
 }
 
 .footer-container {
@@ -133,7 +140,8 @@ footer {
   flex-direction: column;
   height: 620px;
   gap: 21px;
-  padding: 46px 0 47px 0;
+  /* padding: 46px 0 47px 0; */
+  padding: 46px 50px;
 }
 
 .footer-div {
@@ -245,7 +253,7 @@ footer {
   height: 1px;
   width: 100%;
   border: 0.5px solid #686868;
-  margin-top: 20px;
+  margin-top: 100px;
 }
 
 footer p {
@@ -254,6 +262,7 @@ footer p {
   line-height: 120%;
   letter-spacing: 0%;
   text-align: center;
+  margin-top: 10px;
 }
 
 #testimonial {
@@ -337,4 +346,261 @@ footer p {
   font-size: 18px;
   letter-spacing: -1%;
   color: #000;
+}
+
+@media screen and (min-width: 1440px) {
+  .menu-icon {
+    display: none;
+  }
+
+  .header-logo {
+    width: 240px;
+    height: 60px;
+  }
+
+  nav,
+  .header-left {
+    display: flex;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 32px;
+  }
+  nav a {
+    text-decoration: none;
+    color: #2e2e2e;
+    font-weight: 400;
+    font-size: 25px;
+    letter-spacing: 1%;
+    text-align: right;
+    /* text-decoration: underline; */
+    text-decoration-style: solid;
+  }
+
+  nav a:first-child {
+    text-decoration: underline;
+  }
+
+  .header-left {
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+  }
+
+  .header-foot {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 18px;
+    align-items: center;
+  }
+
+  .header-text-right {
+    display: flex;
+    gap: 12px;
+  }
+
+  .header-text {
+    display: flex;
+    border-radius: 5px;
+    padding: 10px 15px;
+    gap: 10px;
+    background-color: #efefef;
+  }
+
+  .header-text p {
+    font-weight: 300;
+    font-size: 25px;
+    letter-spacing: 1%;
+    text-align: right;
+  }
+
+  #hero-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px 0 0;
+    overflow: hidden;
+    height: 600px;
+    background-image: url(./public/image/Group\ 37\(1\).png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center bottom 20px;
+  }
+
+  .hero-body {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: none;
+    padding-left: 300px;
+  }
+
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    width: 587px;
+    height: 310px;
+    gap: 40px;
+  }
+
+  .hero-text h1 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+    font-size: 60px;
+    letter-spacing: -1%;
+    white-space: nowrap;
+  }
+
+  .send {
+    display: flex;
+    width: 46px;
+    height: 46px;
+    align-items: center;
+  }
+
+  .hero-text h2 {
+    font-weight: 400;
+    font-size: 60px;
+    letter-spacing: -1%;
+    text-align: right;
+    padding-left: 220px;
+  }
+
+  .hero-text p {
+    font-weight: 300;
+    font-size: 30px;
+    letter-spacing: -1%;
+  }
+  .hero-images {
+    display: flex;
+    align-items: flex-start;
+    overflow: hidden;
+  }
+
+  .hero-image {
+    width: 570px;
+    height: 674px;
+    object-fit: contain;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+  }
+
+  footer {
+    height: auto; /* Removes the tall 822px mobile height */
+    padding: 60px 80px 30px;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 1086px;
+    height: auto;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .footer-div {
+    display: contents;
+  }
+
+  .footer {
+    order: 1;
+  }
+
+  .link {
+    order: 2;
+    margin-top: 0;
+  }
+
+  .foot-text {
+    order: 3;
+    height: auto;
+    max-width: 280px;
+    align-items: flex-start;
+  }
+
+  .foot-text p {
+    text-align: left;
+    line-height: 140%;
+    margin-top: 0;
+  }
+
+  #testimonial {
+    padding: 60px 80px;
+  }
+
+  .testimonial-wrap {
+    max-width: 1280px;
+    margin: 0 auto;
+    gap: 40px;
+  }
+
+  .testimonial-wrap h2 {
+    font-size: 40px;
+    text-align: left;
+  }
+
+  .testimonial {
+    display: block;
+    width: 100%;
+  }
+
+  .testimonial-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+    width: 100%;
+  }
+
+  .testimonial-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    padding: 36px 28px;
+    border-radius: 16px;
+    gap: 20px;
+  }
+
+  .testimonial-image img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+  }
+
+  .testimonial-test {
+    width: 100%;
+    text-align: left;
+    gap: 12px;
+  }
+
+  .testimonial-card h3 {
+    font-weight: 500;
+    font-size: 20px;
+  }
+
+  .testimonial-card p {
+    font-size: 25px;
+    line-height: 150%;
+  }
+
+  .testimonial-card span {
+    font-weight: 500;
+    font-size: 25px;
+  }
 }
