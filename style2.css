@@ -1,0 +1,49 @@
+.promo-banner {
+  box-sizing: border-box;
+  background: linear-gradient(
+    75deg,
+    rgb(123, 19, 197),
+    rgb(54, 54, 205),
+    rgb(129, 28, 202)
+  );
+  background-color: indigo blue;
+  padding: 4rem 1.5rem 2rem;
+}
+.promo-banner_Content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  gap: 0.5rem;
+  font-family: "system-ui", sans-serif, apple-system;
+}
+.p1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+.p2 {
+  font-size: 3.2rem;
+  font-weight: 400;
+  margin: 0;
+}
+span {
+  font-weight: 400;
+  font-size: 1.3rem;
+  margin: 0;
+}
+.promo-banner button {
+  background-color: #0a0a0a;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
