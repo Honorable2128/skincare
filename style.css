@@ -19,6 +19,7 @@ img {
 
 body {
   font-family: "aeonik-trial", sans-serif;
+  padding: 0.5rem;
 }
 
 header {
@@ -342,9 +343,9 @@ footer p {
 /* WHY CHOOSE XTRAGLEAM */
 
 .why-choose-xtragleam {
-  border: 1px solid;
   padding: 1rem 10px;
   background-color: var(--color-content);
+  margin-bottom: 2rem;
 }
 
 .why-choose-xtragleam h2 {
@@ -380,4 +381,30 @@ footer p {
 .explore-our-range-icon img {
   width: 25px;
   filter: brightness(0) saturate(100%) invert(27%) sepia(90%);
+}
+
+/* PRODUCTS SECTION */
+.products-text {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.product-card {
+  background-color: var(--color-content);
+}
+
+.card-top {
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-top-right {
+  width: 30px;
+}
+
+.star-icon {
+  width: 80px;
 }
