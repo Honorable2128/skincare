@@ -258,6 +258,159 @@ button img {
   letter-spacing: -1%;
   color: #000; /* use a variable */
 }
+.promo-banner {
+  box-sizing: border-box;
+  background: linear-gradient(
+    75deg,
+    rgb(123, 19, 197),
+    rgb(54, 54, 205),
+    rgb(129, 28, 202)
+  );
+  padding: 3rem 1rem 2rem;
+}
+.promo-banner_Content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  gap: 0.5rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.p1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+.p2 {
+  font-size: 2.2rem;
+  font-weight: 400;
+  margin: 0;
+}
+span {
+  font-weight: 400;
+  font-size: 1rem;
+  margin: 0;
+}
+.promo-banner button {
+  background-color: #0a0a0a;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+@media (min-width: 1440px) {
+  .promo-banner {
+    padding: 5rem 2rem 3rem;
+  }
+
+  .p1 {
+    font-size: 2.5rem;
+  }
+
+  .p2 {
+    font-size: 3.2rem;
+  }
+
+  span {
+    font-size: 1.3rem;
+  }
+
+  .promo-banner button {
+    font-size: 1.2rem;
+  }
+}
+.blog {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: stretch;
+  background: #ffffff;
+  padding: 2.5rem 1.25rem;
+  font-family: "Poppins", sans-serif;
+  color: #000000;
+}
+.blog-image {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  width: 100%;
+  height: auto;
+}
+h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+.para-1 {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+ol {
+  padding-left: 1.5rem;
+}
+a {
+  color: #000000;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+.read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: flex-start;
+  background: #111112;
+  border-radius: 999px;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+}
+@media (min-width: 768px) {
+  .blog {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: stretch;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  h2 {
+    font-size: 2.5rem;
+    padding: 4rem 2rem;
+  }
+  .blog-image {
+    height: 100%;
+    max-height: none;
+  }
+  .blog-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
 
 footer {
   height: 822px;
