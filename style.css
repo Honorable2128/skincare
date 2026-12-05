@@ -4,21 +4,25 @@
   box-sizing: border-box;
 }
 
-img {
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  display: block;
-}
+/* Use variable everywhere for your colors */
 
 :root {
   --color-netural-white: #ffffff;
   --color-button: #121212;
   --color-content: #f0f0f0;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-aeonik: "Aeonik-trial", system-ui, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
 }
 
 body {
-  font-family: "aeonik-trial", sans-serif;
+  font-family: var(--font-body);
 }
 
 .header {
@@ -61,10 +65,9 @@ main {
 .hero-body {
   display: flex;
   flex-direction: column;
-  /* margin: 50px 0 0; */
   padding: 50px 0;
-  width: 350px;
-  height: 444px;
+  /* width: 350px; */
+  /* height: 444px; */
   gap: 40px;
   background-image: url("./asset/image/Group\ 37.png");
   background-size: cover;
@@ -77,12 +80,13 @@ main {
   flex-direction: column;
   gap: 15px;
   /* width: 341px; */
-  height: 189px;
+  /* height: 189px; */
 }
 
 .hero-text h1 {
   font-weight: 400;
-  font-size: 58px;
+  /* font-size: 58px; */
+  font-size: 3rem; /* My own - you should increase it on mobile */
   letter-spacing: -1%;
 }
 
@@ -114,6 +118,7 @@ button {
   border-radius: 71.38px;
   gap: 7px;
   padding: 10px 21px;
+  font-family: inherit; /* it makes your button uses your font */
   font-weight: 300;
   font-style: Light;
   font-size: 32px;
@@ -126,6 +131,132 @@ button {
 button img {
   width: 36px;
   height: 36px;
+}
+
+/* WHY CHOOSE XTRAGLEAM */
+
+.why-choose-us {
+  /* border: 1px solid; */
+  padding: 1rem 10px;
+  background-color: var(--color-content);
+}
+
+.why-choose-us h2 {
+  margin: 1rem 0;
+}
+
+.card-image {
+  margin-bottom: 1rem;
+}
+
+.card-text {
+  margin-bottom: 1rem;
+}
+
+.card-text h3 {
+  margin-bottom: 1rem;
+}
+
+.card-text p {
+  font-size: 12px;
+}
+
+.explore-our-range {
+  width: 200px;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 10px 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.explore-our-range-icon img {
+  width: 25px;
+  filter: brightness(0) saturate(100%) invert(27%) sepia(90%);
+}
+
+#testimonial {
+  /* width: 350px; */
+  /* height: 1976px; */
+  background-color: var(--color-content);
+  padding: 20px 16px;
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* width: 305px; */
+  /* height: 1916px; */
+  gap: 30px;
+}
+
+.testimonial-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.testimonial-wrap h2 {
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: -1%;
+  color: #000;
+}
+
+.testimonial-cards {
+  display: flex;
+  flex-direction: column;
+  /* width: 305px; */
+  /* height: 1856px; */
+  gap: 10px;
+}
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 305px;
+  min-height: 260px;
+  border-radius: 14px;
+  padding: 28px 16px;
+  gap: 10px;
+  background-color: var(--color-netural-white);
+}
+
+.testimonial-image img {
+  width: 77px;
+  height: 77px;
+  border-radius: 50%;
+}
+
+.testimonial-test {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.testimonial-card h3 {
+  font-weight: 400;
+  font-size: 18px;
+  letter-spacing: -1%;
+}
+
+.testimonial-card p {
+  font-weight: 300;
+  font-size: 18px;
+  letter-spacing: -1%;
+  color: #3d3c3cf3; /* use a variable */
+}
+
+.testimonial-card span {
+  font-weight: 400;
+  font-size: 18px;
+  letter-spacing: -1%;
+  color: #000; /* use a variable */
 }
 
 footer {
@@ -265,89 +396,6 @@ footer p {
   margin-top: 10px;
 }
 
-#testimonial {
-  /* width: 350px; */
-  /* height: 1976px; */
-  background-color: var(--color-content);
-  padding: 20px 16px;
-}
-
-.testimonial {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  /* width: 305px; */
-  /* height: 1916px; */
-  gap: 30px;
-}
-
-.testimonial-wrap {
-  display: flex;
-  flex-direction: column;
-  gap: 30px;
-}
-
-.testimonial-wrap h2 {
-  font-weight: 400;
-  font-size: 30px;
-  letter-spacing: -1%;
-  color: #000;
-}
-
-.testimonial-cards {
-  display: flex;
-  flex-direction: column;
-  /* width: 305px; */
-  /* height: 1856px; */
-  gap: 10px;
-}
-
-.testimonial-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 305px;
-  height: 260px;
-  border-radius: 14px;
-  padding: 28px 16px;
-  gap: 10px;
-  background-color: var(--color-netural-white);
-}
-
-.testimonial-image img {
-  width: 77px;
-  height: 77px;
-  border-radius: 50%;
-}
-
-.testimonial-test {
-  display: flex;
-  flex-direction: column;
-  gap: 11px;
-}
-
-.testimonial-card h3 {
-  font-weight: 400;
-  font-size: 18px;
-  letter-spacing: -1%;
-}
-
-.testimonial-card p {
-  font-weight: 300;
-  font-size: 18px;
-  letter-spacing: -1%;
-  color: #3d3c3cf3;
-}
-
-.testimonial-card span {
-  font-weight: 400;
-  font-size: 18px;
-  letter-spacing: -1%;
-  color: #000;
-}
-
 @media screen and (min-width: 1440px) {
   .menu-icon {
     display: none;
@@ -369,6 +417,7 @@ footer p {
     align-items: center;
     gap: 32px;
   }
+
   nav a {
     text-decoration: none;
     color: #2e2e2e;
@@ -603,45 +652,4 @@ footer p {
     font-weight: 500;
     font-size: 25px;
   }
-/* WHY CHOOSE XTRAGLEAM */
-
-.why-choose-xtragleam {
-  border: 1px solid;
-  padding: 1rem 10px;
-  background-color: var(--color-content);
-}
-
-.why-choose-xtragleam h2 {
-  margin: 1rem 0;
-}
-
-.xtragleam-image {
-  margin-bottom: 1rem;
-}
-
-.why-choose-xtragleam-text {
-  margin-bottom: 1rem;
-}
-
-.why-choose-xtragleam-text h3 {
-  margin-bottom: 1rem;
-}
-
-.why-choose-xtragleam-text p {
-  font-size: 12px;
-}
-
-.explore-our-range {
-  width: 200px;
-  background: #ffffff;
-  border-radius: 15px;
-  padding: 10px 5px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.explore-our-range-icon img {
-  width: 25px;
-  filter: brightness(0) saturate(100%) invert(27%) sepia(90%);
 }
