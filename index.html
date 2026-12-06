@@ -3,43 +3,121 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://blogfonts.com/css/aWQ9MjA1ODE0JnN1Yj04MTQmYz1hJnR0Zj1hZW9uaWt0cmlhbC1yZWd1bGFyLm90ZiZuPWFlb25pay10cmlhbC0x/aeoniktrial-regular.otf"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
-      type="text/css"
     />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="/style.css" />
     <title>Skin Care</title>
   </head>
   <body>
     <header>
-      <div class="header-logo">
-        <img src="./public/icon/Group 37.png" alt="company-logo" />
+      <div class="header">
+        <div class="header-logo">
+          <img src="./asset/icon/Group 37.png" alt="company-logo" />
+        </div>
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">Shop</a>
+          <a href="#">Spa</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </nav>
+        <div class="header-left">
+          <div class="header-left-icon">
+            <img src="./asset/icon/bag-2_1.png" alt="bag" />
+          </div>
+          <div class="header-left-icon">
+            <img src="./asset/icon/heart.png" alt="heart" />
+          </div>
+          <div class="header-left-icon">
+            <img src="./asset/icon/profile.png" alt="profile" />
+          </div>
+        </div>
+        <div class="menu-icon">
+          <img src="./asset/icon/category.png" alt="menu-icon" />
+        </div>
       </div>
-      <div class="menu-icon">
-        <img src="./public/icon/category.png" alt="menu-icon" />
+      <div class="header-foot">
+        <div class="header-text-right">
+          <div class="header-text">
+            <p>Women</p>
+          </div>
+          <div class="header-text">
+            <p>Men</p>
+          </div>
+          <div class="header-text">
+            <p>Kiddies</p>
+          </div>
+          <div class="header-text">
+            <p>New</p>
+          </div>
+          <div class="header-text">
+            <p>Popular</p>
+          </div>
+        </div>
+        <div class="header-text-left">
+          <img src="./asset/icon/search-normal.png" alt="search-icon" />
+        </div>
       </div>
     </header>
     <main>
       <section id="hero-section">
         <div class="hero-body">
           <div class="hero-text">
-            <h1>Glow Beyond</h1>
-            <h2>Expectations</h2>
+            <h1>
+              Glow Beyond
+              <div class="send">
+                <img src="./asset/icon/send.png" alt="send" />
+              </div>
+              Expectations
+            </h1>
             <p>
               Clean, effective, and cruelty-free skincare made to deliver
               visible results.
             </p>
           </div>
-          <button>Shop Now <img src="./public/icon/send.png" alt="" /></button>
+          <button>
+            Shop Now <img src="./asset/icon/arrow-right.png" alt="" />
+          </button>
+        </div>
+        <div class="hero-images">
+          <div class="hero-image">
+            <img src="./asset/image/Group 6270.png" alt="hero" />
+          </div>
         </div>
       </section>
+      <!-- <section class="why-choose-us">
+        <h2>Why Choose Xtragleam?</h2>
+        <div class="card-image">
+          <img src="./asset/image/Frame 6269.png" alt="Why Choose Xtragleam" />
+        </div>
+
+        <div class="card-text">
+          <h3>Struggling with acne issues?</h3>
+          <p>
+            At Xtragleam Skincare, we understand how frustrating acne can be,
+            and we’re here to help you regain confidence in your skin. Our
+            carefully designed recovery process targets acne at its root while
+            soothing and nourishing your skin for long-term health.
+          </p>
+        </div>
+        <div class="explore-our-range">
+          <span>Explore Our Range</span>
+          <div class="explore-our-range-icon">
+            <img src="./asset/icon/send.png" alt="" />
+          </div>
+        </div>
+      </section> -->
+
 
       <section class="why-choose-xtragleam">
         <h2>Why Choose Xtragleam?</h2>
         <div class="Xtragleam-card">
           <div class="xtragleam-image">
-            <img src="./public/image/Frame 6269.png" alt="" />
+            <img src="./asset/image/Frame 6269.png" alt="" />
           </div>
 
           <div class="why-choose-xtragleam-text">
@@ -56,7 +134,7 @@
         <div class="explore-our-range">
           <span>Explore Our Range</span>
           <div class="explore-our-range-icon">
-            <img src="./public/icon/send.png" alt="" />
+            <img src="./asset/icon/arrow-right.png" alt="" />
           </div>
         </div>
       </section>
@@ -74,16 +152,16 @@
                 <div class="card-top-left">
                   <span>Best-Sellers</span>
                   <div class="star-icon">
-                    <img src="./public/icon/★★★★★.png" alt="" />
+                    <img src="./asset/icon/★★★★★.png" alt="" />
                   </div>
                 </div>
                 <div class="card-top-right">
-                  <img src="./public/icon/Frame 6281.png" alt="" />
+                  <img src="./asset/icon/Frame 6281.png" alt="" />
                 </div>
               </div>
               <div class="main-product">
                 <img
-                  src="./public/image/PHOTO-2024-09-23-17-29-14-removebg-preview 1.png"
+                  src="./asset/image/PHOTO-2024-09-23-17-29-14-removebg-preview 1.png"
                   alt=""
                 />
               </div>
@@ -100,7 +178,7 @@
               <div class="add-to-cart">
                 <button>Add to Cart</button>
                 <div class="add-to-cart-icon">
-                  <img src="./public/icon/bag-2.png" alt="" />
+                  <img src="./asset/icon/bag-2.png" alt="" />
                 </div>
               </div>
             </div>
@@ -112,16 +190,16 @@
                 <div class="card-top-left">
                   <span>Refined</span>
                   <div class="star-icon">
-                    <img src="./public/icon/★★★★★.png" alt="" />
+                    <img src="./asset/icon/★★★★★.png" alt="" />
                   </div>
                 </div>
                 <div class="card-top-right">
-                  <img src="./public/icon/Frame 6281.png" alt="" />
+                  <img src="./asset/icon/Frame 6281.png" alt="" />
                 </div>
               </div>
               <div class="main-product">
                 <img
-                  src="./public/image/IMG_2207-removebg-preview 1.png"
+                  src="./asset/image/IMG_2207-removebg-preview 1.png"
                   alt=""
                 />
               </div>
@@ -138,7 +216,7 @@
               <div class="add-to-cart">
                 <button>Add to Cart</button>
                 <div class="add-to-cart-icon">
-                  <img src="./public/icon/bag-2.png" alt="" />
+                  <img src="./asset/icon/bag-2.png" alt="" />
                 </div>
               </div>
             </div>
@@ -150,15 +228,15 @@
                 <div class="card-top-left">
                   <span>Top</span>
                   <div class="star-icon">
-                    <img src="./public/icon/★★★★★.png" alt="" />
+                    <img src="./asset/icon/★★★★★.png" alt="" />
                   </div>
                 </div>
                 <div class="card-top-right">
-                  <img src="./public/icon/Frame 6281.png" alt="" />
+                  <img src="./asset/icon/Frame 6281.png" alt="" />
                 </div>
               </div>
               <div class="main-product">
-                <img src="./public/image/image 20.png" alt="" />
+                <img src="./asset/image/image 20.png" alt="" />
               </div>
             </div>
             <div class="about-product">
@@ -173,7 +251,7 @@
               <div class="add-to-cart">
                 <button>Add to Cart</button>
                 <div class="add-to-cart-icon">
-                  <img src="./public/icon/bag-2.png" alt="" />
+                  <img src="./asset/icon/bag-2.png" alt="" />
                 </div>
               </div>
             </div>
@@ -185,15 +263,15 @@
                 <div class="card-top-left">
                   <span>Best-Sellers</span>
                   <div class="star-icon">
-                    <img src="./public/icon/★★★★★.png" alt="" />
+                    <img src="./asset/icon/★★★★★.png" alt="" />
                   </div>
                 </div>
                 <div class="card-top-right">
-                  <img src="./public/icon/Frame 6281.png" alt="" />
+                  <img src="./asset/icon/Frame 6281.png" alt="" />
                 </div>
               </div>
               <div class="main-product">
-                <img src="./public/image/image 18.png" alt="" />
+                <img src="./asset/image/image 18.png" alt="" />
               </div>
             </div>
             <div class="about-product">
@@ -208,7 +286,7 @@
               <div class="add-to-cart">
                 <button>Add to Cart</button>
                 <div class="add-to-cart-icon">
-                  <img src="./public/icon/bag-2.png" alt="" />
+                  <img src="./asset/icon/bag-2.png" alt="" />
                 </div>
               </div>
             </div>
@@ -220,16 +298,16 @@
                 <div class="card-top-left">
                   <span>Best-Sellers</span>
                   <div class="star-icon">
-                    <img src="./public/icon/★★★★★.png" alt="" />
+                    <img src="./asset/icon/★★★★★.png" alt="" />
                   </div>
                 </div>
                 <div class="card-top-right">
-                  <img src="./public/icon/Frame 6281.png" alt="" />
+                  <img src="./asset/icon/Frame 6281.png" alt="" />
                 </div>
               </div>
               <div class="main-product">
                 <img
-                  src="./public/image/image 14.png"
+                  src="./asset/image/image 14.png"
                   alt=""
                 />
               </div>
@@ -246,7 +324,7 @@
               <div class="add-to-cart">
                 <button>Add to Cart</button>
                 <div class="add-to-cart-icon">
-                  <img src="./public/icon/bag-2.png" alt="" />
+                  <img src="./asset/icon/bag-2.png" alt="" />
                 </div>
               </div>
             </div>
@@ -258,16 +336,16 @@
                 <div class="card-top-left">
                   <span>Best-Sellers</span>
                   <div class="star-icon">
-                    <img src="./public/icon/★★★★★.png" alt="" />
+                    <img src="./asset/icon/★★★★★.png" alt="" />
                   </div>
                 </div>
                 <div class="card-top-right">
-                  <img src="./public/icon/Frame 6281.png" alt="" />
+                  <img src="./asset/icon/Frame 6281.png" alt="" />
                 </div>
               </div>
               <div class="main-product">
                 <img
-                  src="./public/image/image (1).png"
+                  src="./asset/"
                   alt=""
                 />
               </div>
@@ -284,7 +362,7 @@
                <div class="add-to-cart">
                 <button>Add to Cart</button>
                 <div class="add-to-cart-icon">
-                  <img src="./public/icon/bag-2.png" alt="" />
+                  <img src="./asset/icon/bag-2.png" alt="" />
                 </div>
               </div>
             </div>
@@ -363,6 +441,79 @@
               <div class="testimonial-card">
                 <div class="testimonial-image">
                   <img src="./public/image//Ellipse 252 (4).png" alt="image" />
+
+      <section id="testimonial">
+        <div class="testimonial-wrap">
+          <h2>Testimonial</h2>
+          <div class="testimonial">
+            <div class="testimonial-cards">
+              <div class="testimonial-card">
+                <div class="testimonial-image">
+                  <img src="./asset/image/image 26.png" alt="image" />
+                </div>
+                <div class="testimonial-test">
+                  <h3>2 weeks of using Glow Serum</h3>
+                  <p>
+                    After 2 weeks of using Xtragleam, my skin has never felt
+                    smoother. Thank you!” – <span> Lisa, Verified Buyer </span>
+                  </p>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-image">
+                  <img src="./asset/image/Ellipse 252.png" alt="image" />
+                </div>
+                <div class="testimonial-test">
+                  <h3>Dermatologist Recommendation</h3>
+                  <p>
+                    As a dermatologist, I recommend Xtragleam to my clients for
+                    its effective, natural ingredients.” –
+                    <span> Dr. Jane O., Dermatologist</span>
+                  </p>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-image">
+                  <img src="./asset/image/Ellipse 252 (1).png " alt="image" />
+                </div>
+                <div class="testimonial-test">
+                  <h3>Beauty Influencer</h3>
+                  <p>
+                    Xtragleam is my go-to for glowing skin before events!” –
+                    <span> SkincareGuru, Beauty Influencer </span>
+                  </p>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-image">
+                  <img src="./asset/image/Ellipse 252 (2).png" alt="image" />
+                </div>
+                <div class="testimonial-test">
+                  <h3>Game Changer</h3>
+                  <p>
+                    The Glow Serum is a game-changer. My dark spots faded within
+                    weeks, and my skin feels so hydrated!” –
+                    <span> Emma L., Verified Buyer </span>
+                  </p>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-image">
+                  <img src="./asset/image/Ellipse 252 (3).png" alt="image" />
+                </div>
+                <div class="testimonial-test">
+                  <h3>More Confident</h3>
+                  <p>
+                    I’ve struggled with acne for years, but Xtragleam changed
+                    everything! My skin is glowing, and I’ve never felt more
+                    confident.” – <span> Sarah A., Verified Buyer </span>
+                  </p>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-image">
+                  <img src="./asset/image/Ellipse 252 (4).png" alt="image" />
+
                 </div>
                 <div class="testimonial-test">
                   <h3>More Confident</h3>
@@ -376,13 +527,75 @@
             </div>
           </div>
         </div>
+
+
+      </section>
+      <section class="promo-banner">
+        <div class="promo-banner-content">
+          <p class="promo-banner-title">Don't Miss Out: Limited-Time Offer!</p>
+          <p class="promo-banner-offer">
+            Enjoy 20% off your first purchase with code <strong>GLOW20</strong>
+          </p>
+          <p class="promo-banner-timer">
+            Hurry, offer ends in
+            <span class="promo-banner-countdown">
+              <span id="hours">12</span>hrs <span id="minutes">30</span>mins
+              <span id="seconds">56</span>secs
+            </span>
+          </p>
+          <a href="/shop" class="promo-banner-button">
+            Shop the Sale
+            <img
+              src="./asset/icon/arrow-right.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="blog">
+        <article class="blog-content">
+          <h2>Your Guide to Radiant Skin</h2>
+          <h3>5 Mistakes That Might Be Hurting Your Skin</h3>
+          <p class="blog-intro">
+            Your skincare routine plays a crucial role in maintaining healthy,
+            radiant skin. However, some common habits might be doing more harm
+            than good. Here are five mistakes to avoid:
+          </p>
+          <ol class="blog-tips">
+            <li>Overwashing Your Face</li>
+          </ol>
+          <p class="blog-excerpt">
+            Washing too often or using harsh cleansers can strip…
+            <a href="#" class="blog-continue">Continue Reading</a>
+          </p>
+          <a href="/blog/skin-mistakes" class="blog-read-more">
+            Read More Blog Post
+            <img
+              src="./asset/icon/send-black.png"
+              alt=""
+              width="20"
+              height="20"
+            />
+          </a>
+        </article>
+
+        <div class="blog-image">
+          <img
+            src="./asset/image/Frame 6269 (1).png"
+            alt="Description of the image"
+          />
+        </div>
+
       </section>
     </main>
     <footer>
       <div class="footer-container">
         <div class="footer-div">
           <div class="footer">
-            <img src="./public/icon/Group 37 (1).png" alt="logo" />
+            <img src="./asset/icon/Group 37 (1).png" alt="logo" />
           </div>
           <div class="foot-text">
             <p>Be the first to get notification about our upcoming event</p>
@@ -404,16 +617,16 @@
           </div>
         </div>
         <div class="link">
-          <h2>Quick Link</h2>
+          <h2>Company</h2>
           <div class="link-link">
             <a href="#">Privacy Policy</a>
             <a href="#">Terms of Service</a>
             <a href="#">Legal</a>
           </div>
         </div>
-        <div class="line"></div>
-        <p>&copy; 2026, Piccadelly Genius School. All Right Reserved</p>
       </div>
+      <div class="line"></div>
+      <p>&copy; 2026, Piccadelly Genius School. All Right Reserved</p>
     </footer>
   </body>
 </html>
