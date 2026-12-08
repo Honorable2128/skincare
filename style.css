@@ -261,46 +261,65 @@ button img {
   letter-spacing: -1%;
   color: #000; /* use a variable */
 }
-
-/* Blog section */
-
-a:focus-visible {
-  outline: 3px solid var(--color-banner-start);
-  outline-offset: 3px;
+/* /1. Global Reset & Base Typography */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* 2. Promo Banner (Mobile-First Base) */
+/* ---------- PROMO BANNER (desktop) ---------- */
 .promo-banner {
-  margin-bottom: 20px;
-  padding: 28px 20px 30px;
-  border-radius: 8px;
-  background-image: linear-gradient(
-    to top right,
-    var(--color-banner-start),
-    var(--color-banner-end)
-  );
-  color: var(--color-netural-white);
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+  background: linear-gradient(100deg, #7b1d63 0%, #1b17a8 55%, #8a0fa8 100%);
+  color: #fff;
   text-align: center;
+  box-sizing: border-box;
 }
 
 .promo-banner-content {
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 64px 40px;
+  box-sizing: border-box;
 }
 
 .promo-banner-title {
-  max-width: 260px;
+  margin: 0 0 16px;
+  font-size: 56px;
   font-weight: 700;
-  font-size: 22px;
-  line-height: 26px;
+  line-height: 1.15;
 }
 
 .promo-banner-offer {
-  max-width: 280px;
-  margin-top: 8px;
-  font-weight: 300;
-  font-size: 15px;
-  line-height: 22px;
+  margin: 0 0 48px;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.3;
 }
 
 .promo-banner-offer strong {
@@ -308,94 +327,132 @@ a:focus-visible {
 }
 
 .promo-banner-timer {
-  margin-top: 24px;
+  margin: 0 0 48px;
+  max-width: 13.5em;            /* makes it wrap onto 2 lines like the design */
+  font-size: 88px;
   font-weight: 400;
-  font-size: 22px;
-  line-height: 30px;
+  line-height: 1.05;
 }
 
 .promo-banner-countdown {
-  display: block;
-  font-weight: 600;
+  font-variant-numeric: tabular-nums;   /* digits don't jump width while counting */
 }
 
 .promo-banner-button {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 42px;
-  margin-top: 24px;
-  padding: 0 24px;
-  border-radius: 50px;
-  background-color: var(--color-netural-white);
-  color: var(--color-button);
-  font-weight: 400;
-  font-size: 14px;
+  gap: 12px;
+  padding: 18px 32px;
+  background: #fff;
+  color: #000;
+  border-radius: 999px;
+  font-size: 32px;
   text-decoration: none;
 }
 
-.promo-banner a:focus-visible {
-  outline-color: var(--color-netural-white);
+.promo-banner-button img {
+  width: 28px;
+  height: 28px;
+  display: block;
 }
 
-.promo-banner-button img,
-.blog-read-more img {
-  flex-shrink: 0;
-  width: 20px;
-  height: 20px;
+/* ---------- TABLET ---------- */
+@media (max-width: 1024px) {
+  .promo-banner-title { font-size: 44px; }
+  .promo-banner-offer { font-size: 28px; margin-bottom: 36px; }
+  .promo-banner-timer { font-size: 64px; margin-bottom: 36px; }
+  .promo-banner-button { font-size: 24px; padding: 14px 26px; }
+  .promo-banner-button img { width: 24px; height: 24px; }
 }
 
+/* ---------- MOBILE (350px) ---------- */
+@media (max-width: 600px) {
+  .promo-banner-content {
+    padding: 40px 20px;
+  }
+
+  .promo-banner-title {
+    font-size: 26px;
+    margin-bottom: 12px;
+  }
+
+  .promo-banner-offer {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+
+  .promo-banner-timer {
+    font-size: 28px;
+    max-width: none;
+    margin-bottom: 28px;
+  }
+
+  .promo-banner-button {
+    font-size: 16px;
+    padding: 12px 22px;
+    gap: 8px;
+  }
+
+  .promo-banner-button img {
+    width: 18px;
+    height: 18px;
+  }
+}
+/* ---------- BLOG SECTION (desktop) ---------- */
 .blog {
   display: flex;
-  flex-direction: column;
-  gap: 28px;
-  padding: 28px 10px 10px;
-  border-radius: 8px;
-  background-color: var(--color-content);
+  align-items: stretch; /* text and image columns get the same height */
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+  background: #f0f0f0;
+  overflow: hidden;
 }
 
+/* TEXT COLUMN */
 .blog-content {
+  flex: 1 1 55%;
   display: flex;
   flex-direction: column;
+  justify-content: space-between; /* heading at top, button at bottom */
+  gap: 32px;
+  padding: 48px 48px 48px 40px;
+  box-sizing: border-box;
 }
 
 .blog-content h2 {
-  margin-bottom: 30px;
+  margin: 0;
+  font-size: 48px;
   font-weight: 400;
-  font-size: 22px;
-  line-height: 28px;
-  color: var(--color-button);
+  line-height: 1.1;
+  color: #000;
 }
 
-.blog-content h3 {
-  margin-bottom: 4px;
+.blog-body h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
   font-weight: 500;
-  font-size: 13px;
-  line-height: 20px;
-  color: var(--color-button);
+  color: #000;
 }
 
 .blog-intro,
-.blog-tips,
 .blog-excerpt {
-  font-weight: 300;
-  font-size: 12px;
-  line-height: 20px;
-  color: var(--color-text-muted);
+  margin: 0 0 12px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
 }
 
 .blog-tips {
-  list-style-position: inside;
-}
-
-.blog-excerpt {
-  margin-bottom: 20px;
+  margin: 0 0 4px;
+  padding-left: 1.2em;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
 }
 
 .blog-continue {
-  font-weight: 400;
-  color: var(--color-button);
+  color: #000;
   text-decoration: underline;
 }
 
@@ -403,24 +460,79 @@ a:focus-visible {
   align-self: flex-start;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 40px;
-  padding: 0 20px;
-  border-radius: 50px;
-  background-color: var(--color-netural-white);
-  color: var(--color-button);
-  font-weight: 400;
-  font-size: 13px;
+  gap: 10px;
+  padding: 14px 24px;
+  background: #fff;
+  color: #000;
+  border-radius: 999px;
   text-decoration: none;
+  font-size: 18px;
+}
+
+.blog-read-more img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+/* IMAGE COLUMN: fills the full height of the text column */
+.blog-image {
+  flex: 1 1 45%;
+  position: relative;
+  min-height: 0;
 }
 
 .blog-image img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
-  border-radius: 0;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
 }
 
+/* ---------- MOBILE (350px) ---------- */
+@media (max-width: 768px) {
+  .blog {
+    flex-direction: column; /* text on top, image below (HTML order) */
+  }
+
+  .blog-content {
+    flex: none;
+    padding: 24px 20px;
+    gap: 20px;
+  }
+
+  .blog-content h2 {
+    font-size: 28px;
+  }
+
+  .blog-body h3 {
+    font-size: 16px;
+  }
+
+  .blog-intro,
+  .blog-excerpt,
+  .blog-tips {
+    font-size: 14px;
+  }
+
+  .blog-read-more {
+    font-size: 14px;
+    padding: 12px 18px;
+  }
+
+  .blog-read-more img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .blog-image {
+    flex: none;
+    height: 280px; /* image needs its own height once stacked */
+  }
+}
 footer {
   height: auto;
   background-color: var(--color-button);
