@@ -25,6 +25,8 @@ img {
 }
 
 body {
+  font-family: "aeonik-trial", sans-serif;
+  padding: 0.5rem;
   font-family: var(--font-body);
 }
 
@@ -112,7 +114,7 @@ main {
 }
 
 button {
-  display: flex;
+  /* display: flex;
   justify-content: center;
   align-items: center;
   border: none;
@@ -648,6 +650,12 @@ footer p {
     background-position: bottom -20px left 160px;
   }
 
+  .why-choose-xtragleam {
+    padding: 1rem 10px;
+    background-color: var(--color-content);
+    margin-bottom: 2rem;
+  }
+
   .hero-body {
     display: flex;
     flex-direction: column;
@@ -846,4 +854,79 @@ footer p {
     font-weight: 500;
     font-size: 25px;
   }
+}
+
+/* PRODUCTS SECTION */
+.product {
+  background-color: #f0f0f0;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+}
+
+.products-text {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.product-card {
+  /* background-color: var(--color-content); */
+  background-color: #0000001a;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-top-right {
+  width: 30px;
+}
+
+.star-icon {
+  width: 80px;
+}
+
+.main-product {
+  width: 150px;
+  margin: auto;
+}
+
+.about-product {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.prize span:first-child {
+  color: #00000069;
+}
+
+.add-to-cart {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background-color: var(--color-button);
+  border: none;
+  border-radius: 15px;
+  padding: 5px;
+}
+
+.add-to-cart button {
+  /* width: 90px; */
+  /* padding: 0.5rem; */
+  background-color: transparent;
+  font-size: 14px;
+  border: none;
+
+  /* font-style: Light; */
+  color: var(--color-netural-white);
+}
+
+.add-to-cart-icon {
+  color: #e9e9e9;
 }
