@@ -24,6 +24,10 @@ img {
   display: block;
 }
 
+a{
+  text-decoration: none;
+}
+
 body {
   font-family: var(--font-body);
 }
@@ -41,6 +45,32 @@ nav,
 .header-foot,
 .hero-images {
   display: none;
+}
+
+aside{
+  background-color: var(--color-netural-white);
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  padding: 3rem;
+  align-items: center;
+  gap: 2rem;
+  transform: translateX(-100%);
+  transition: all 1s ease;
+}
+
+aside a{
+  color: var(--color-button);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.top{
+  transform: translateX(0);
+  transition: all 1s ease-in-out;
 }
 
 .header-logo {
@@ -116,7 +146,7 @@ button {
   justify-content: center;
   align-items: center;
   border: none;
-  width: 341px;
+  max-width: 341px;
   height: 57px;
   border-radius: 71.38px;
   gap: 7px;
